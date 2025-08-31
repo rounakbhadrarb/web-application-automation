@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="UI Suite" parallel="classes" thread-count="3">
+  <listeners>
+    <listener class-name="com.example.afw.listeners.TestListener"/>
+  </listeners>
+  <test name="Login Tests">
+    <classes>
+      <class name="com.example.afw.tests.LoginTest"/>
+    </classes>
+  </test>
+</suite>

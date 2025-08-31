@@ -1,0 +1,26 @@
+2025-08-31 00:04:13.862 INFO  LoginTest - Starting Login Test
+2025-08-31 00:04:13.886 INFO  LoginTest - The Password is Password for all users:
+secret_sauce
+2025-08-31 00:04:24.053 INFO  LoginTest - Login Test completed successfully!
+2025-08-31 00:08:20.931 INFO  LoginTest - Starting Login Test
+2025-08-31 00:08:20.952 INFO  LoginTest - The Password is Password for all users:
+secret_sauce
+2025-08-31 00:08:31.128 INFO  LoginTest - Login Test completed successfully!
+2025-08-31 00:08:41.316 INFO  LoginTest - Starting Login Test
+2025-08-31 00:08:41.342 INFO  LoginTest - The Password is secret_sauce
+2025-08-31 00:08:51.521 INFO  LoginTest - Login Test completed successfully!
+2025-08-31 00:13:36.376 INFO  LoginTest - Starting Login Test
+2025-08-31 00:13:36.397 INFO  LoginTest - The Password is secret_sauce
+2025-08-31 00:13:46.573 INFO  LoginTest - Login Test completed successfully!
+2025-08-31 00:16:47.929 INFO  LoginTest - Starting Login Test
+2025-08-31 00:16:47.952 INFO  LoginTest - The Password is secret_sauce
+2025-08-31 00:16:58.124 INFO  LoginTest - Login Test completed successfully!
+2025-08-31 00:17:04.189 INFO  LoginTest - Starting Login Test
+2025-08-31 00:17:04.220 INFO  LoginTest - The Password is secret_sauce
+2025-08-31 00:17:14.393 INFO  LoginTest - Login Test completed successfully!
+2025-08-31 00:17:35.910 INFO  LoginTest - Starting Login Test
+2025-08-31 00:17:35.932 INFO  LoginTest - The Password is secret_sauce
+2025-08-31 00:17:56.104 INFO  LoginTest - Login Test completed successfully!
+2025-08-31 00:23:06.387 INFO  LoginTest - Starting Login Test
+2025-08-31 00:23:06.410 INFO  LoginTest - The Password is secret_sauce
+2025-08-31 00:23:26.588 INFO  LoginTest - Login Test completed successfully!
